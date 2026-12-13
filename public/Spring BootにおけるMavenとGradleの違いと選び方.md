@@ -187,6 +187,8 @@ MavenとGradleにはそれぞれメリットがあるため、プロジェクト
 
 ## 資料
 
-- [Spring Initializr](https://start.spring.io/)
-- [Apache Maven](https://maven.apache.org/)
-- [Gradle](https://docs.gradle.org/current/userguide/userguide.html)
+https://start.spring.io/
+
+https://maven.apache.org/
+
+https://docs.gradle.org/current/userguide/userguide.html
