@@ -4,9 +4,9 @@ tags:
   - Java
   - SpringBoot
   - Maven
-  - Gradle
+  - gradle
 private: false
-updated_at: '2026-12-13T12:20:18+09:00'
+updated_at: '2026-12-13T12:22:19+09:00'
 id: 8b68a03b42452a25fd82
 organization_url_name: null
 slide: false
